@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Mullion</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Mon, 31 Aug 2026 12:37:37 +0000</pubDate>
+            <link>https://github.com/vhpoet/mullion-releases</link>
+            <sparkle:version>1.0.0</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/vhpoet/mullion-releases/releases/download/v1.0.0/Mullion-1.0.0.dmg" length="3208399" type="application/octet-stream" sparkle:edSignature="SAs97/KP8bsSpZohYUqVfMFKsWIJxjXUNWLR/j9iHm4D4L9rrTJVkxt7wDwSvp2J0pMwOJ5uAoEkYyyw6PGyDg=="/>
+        </item>
+    </channel>
+</rss>
