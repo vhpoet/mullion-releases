@@ -3,13 +3,26 @@
     <channel>
         <title>Mullion</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Mon, 31 Aug 2026 16:35:25 +0000</pubDate>
+            <link>https://github.com/vhpoet/mullion-releases</link>
+            <sparkle:version>1.1.0</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/vhpoet/mullion-releases/main/Mullion-1.1.0.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/vhpoet/mullion-releases/releases/download/v1.1.0/Mullion-1.1.0.dmg" length="3623891" type="application/octet-stream" sparkle:edSignature="3sHqrsRDbYV9b8QpOfpehnVGzzHiAV2P3x6YY3MYThRmwSCAuz8OAQv7JRsccTClNlD7TRKYU4SLsn9yTR7gBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/vhpoet/mullion-releases/releases/download/v1.1.0/Mullion1.1.0-1.0.0.delta" sparkle:deltaFrom="1.0.0" length="497242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7WIpGHj2BhrHD4Cp4uPn3OT03mX1APGkBa6IPml8Zzio8IfPg5bJ/quIOinqEqeat9Cmirs7eaFWOoF4GyAiDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Mon, 31 Aug 2026 12:37:37 +0000</pubDate>
             <link>https://github.com/vhpoet/mullion-releases</link>
             <sparkle:version>1.0.0</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/vhpoet/mullion-releases/releases/download/v1.0.0/Mullion-1.0.0.dmg" length="3208399" type="application/octet-stream" sparkle:edSignature="SAs97/KP8bsSpZohYUqVfMFKsWIJxjXUNWLR/j9iHm4D4L9rrTJVkxt7wDwSvp2J0pMwOJ5uAoEkYyyw6PGyDg=="/>
+            <enclosure url="https://github.com/vhpoet/mullion-releases/releases/download/v1.1.0/Mullion-1.0.0.dmg" length="3208399" type="application/octet-stream" sparkle:edSignature="SAs97/KP8bsSpZohYUqVfMFKsWIJxjXUNWLR/j9iHm4D4L9rrTJVkxt7wDwSvp2J0pMwOJ5uAoEkYyyw6PGyDg=="/>
         </item>
     </channel>
 </rss>
